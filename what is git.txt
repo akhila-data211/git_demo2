@@ -1,2 +1,2 @@
 git and git hub
-git is a software
+
